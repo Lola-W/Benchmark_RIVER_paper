@@ -52,20 +52,6 @@ Use the complete TSV files when plotting, not Git LFS pointer files. This local
 package contains the complete tables. A separate DOI-backed data deposit can
 also distribute them, preserving their filenames and relative locations.
 
-## Analysis scope and publication status
-
-The pipeline READMEs describe software, references, input locations, and cluster
-execution. BAM/CRAM files, reference genomes, containers, and large intermediate
-datasets must be supplied separately. Input placeholders contain filenames only.
-
-Existing analysis parameters and plotting code are preserved.
-
-Before public release, complete the following:
-
-- Replace the ppmSeq repository placeholder and provide reviewer/reader access to RIVER.
-- Supply sequencing-data accessions and stable sources for custom masks, models, and other derived resources listed in the pipeline documentation.
-- Specify the license for the original benchmark code and reuse terms for the processed tables. RIVER's MIT license applies to the separate RIVER package. Preserve attribution and license terms for reused third-party code, including the GPL-3.0 lab workflow source cited in the calling README.
-
 ## Contact info
 
 - Jiaming Weng: jmweng@ucsd.edu
