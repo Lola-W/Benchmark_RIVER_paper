@@ -16,8 +16,7 @@ as its working directory. Inputs are in `../raw_data/`, shared styling is in
 
 The filenames use manuscript numbering; original chunk names are retained.
 For Figure 5g use the `fig2a-style-four-pattern-export` chunk. Other exploratory
-exports in that notebook are not the Figure 5g panel. These scripts cover the
-listed panels, not every panel in the manuscript.
+exports in that notebook are not the Figure 5g panel.
 
 ## Python coverage plot
 
