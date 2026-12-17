@@ -33,8 +33,7 @@ Rscript -e 'rmarkdown::render("fig2c_trinucleotide_minimal.Rmd")'
 
 Run other R notebooks from `figure/`, evaluating chunks in order. Data paths are
 relative to this package; see [figure requirements and usage](figure/README.md).
-The supplied tables support the listed plotting scripts. This is not a complete
-collection of every manuscript panel.
+The supplied tables support the listed plotting scripts.
 
 ## Large figure inputs
 
